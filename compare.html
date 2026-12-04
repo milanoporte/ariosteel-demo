@@ -4,6 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مقایسهٔ نسخه‌ها — آریو استیل کنترل</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
 <style>
   @font-face{
     font-family:Vazirmatn;
@@ -78,7 +80,19 @@
   @media(max-width:860px){
     .grid{grid-template-columns:1fr}
     .pane{min-height:70vh}
-    .tools{margin-inline-start:0;width:100%}
+    .top{padding:9px 14px;gap:8px 12px}
+    .tools{margin-inline-start:0;width:100%;gap:8px 12px;font-size:11.5px}
+    .tools button{padding:6px 11px;border-radius:8px}
+  }
+  @media(max-width:520px){
+    .brand{font-size:13.5px}
+    .brand small{display:none}
+    .tools{gap:6px 10px;font-size:11px}
+    .tools a{font-size:11px}
+    body.mobile .grid{gap:12px;padding:12px}
+    body.mobile .pane{height:700px}
+    .pane__head{font-size:11px;padding:7px 12px}
+    .pane__head span{font-size:10.5px}
   }
 </style>
 </head>
